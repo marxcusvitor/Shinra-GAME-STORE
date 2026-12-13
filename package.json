@@ -1,0 +1,13 @@
+{
+  "name": "shin-game-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shin Game Store web application with a COBOL business-logic backend",
+  "scripts": {
+    "build:cobol": "mkdir -p bin && cobc -x -free cobol/main.cob -o bin/shin-game-store",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
