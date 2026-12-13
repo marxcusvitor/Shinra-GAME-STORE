@@ -2,6 +2,14 @@
 
 A simple online game store based on the supplied `main.cob` program. The application uses HTML, CSS, and JavaScript for the UI, Node.js/Express for the API, and GnuCOBOL for the actual order calculations.
 
+## Microsoft Learn Achievement
+
+https://learn.microsoft.com/api/achievements/share/en-us/MarxcusVitor-2201/97WMY3RU?sharingId=BAEB4A3CBDE42152&fbclid=IwZXh0bgNhZW0CMTAAcGRvZgVicmlkETFkVVpJSFExWlpGcng3ZDdyc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH3lufn3NhVq6H2G9f_jxyM889XShmA4Sxd-5l5hZNV7zW632-IyuzJlks7dZ_aem_qjIUxay5Zpio9wKCzZ5bhA
+
+## Website Preview
+
+https://miniature-computing-machine-gxwvj6q7p6g5h9xqp-3000.app.github.dev/
+
 ## Games and prices
 
 | Game | Price | Initial available quantity |
@@ -55,3 +63,9 @@ The original COBOL rules are retained: a 10% discount applies when the subtotal 
 ```
 
 The API runs the compiled COBOL program for each order. If the COBOL executable has not been built, run `npm run build:cobol` first.
+
+## Developer 
+
+Marxcus Jezryll Vitor
+
+Activity in COBOL Online Shopping Application
